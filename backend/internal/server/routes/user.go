@@ -105,3 +105,10 @@ func RegisterUserRoutes(
 		}
 	}
 }
+
+		// 对话记录（RD0自定义）
+		conversations := authenticated.Group("/conversations")
+		{
+			conversations.GET("", h.Conversation.GetConversations)
+			conversations.GET("/:request_id", h.Conversation.GetConversationByRequest)
+		}

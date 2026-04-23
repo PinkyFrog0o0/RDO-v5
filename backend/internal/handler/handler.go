@@ -48,6 +48,7 @@ type Handlers struct {
 	OpenAIGateway  *OpenAIGatewayHandler
 	Setting        *SettingHandler
 	Totp           *TotpHandler
+	Conversation    *ConversationHandler
 	Payment        *PaymentHandler
 	PaymentWebhook *PaymentWebhookHandler
 }

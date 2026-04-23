@@ -110,6 +110,7 @@ func ProvideHandlers(
 		Totp:           totpHandler,
 		Payment:        paymentHandler,
 		PaymentWebhook: paymentWebhookHandler,
+		Conversation:    conversationHandler,
 	}
 }
 
